@@ -1,0 +1,1081 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About DELIXI Electric | ExcelTechPlus Lebanon</title>
+  <meta name="description" content="Learn about DELIXI Electric – a global electrical brand offering power distribution, automation, and industrial control solutions. Official partner of ExcelTechPlus in Lebanon.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.exceltechplus.com/delixi.html">
+  <link rel="icon" type="image/png" href="eLogo (1).png">
+  <link rel="stylesheet" href="navbar.css">
+  <link rel="stylesheet" href="footer.css">
+
+  <style>
+    /* ============================================================
+       Base
+    ============================================================ */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: #f2f7ff;
+      color: #0a1628;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      line-height: 1.6;
+    }
+
+    /* ============================================================
+       Page Header
+    ============================================================ */
+    .page-header {
+      background: linear-gradient(135deg, #071120 0%, #0d2045 45%, #0f2d60 100%);
+      padding: 80px 40px 72px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .page-header::before {
+      content: '';
+      position: absolute;
+      top: -120px; right: -120px;
+      width: 480px; height: 480px;
+      background: radial-gradient(circle, rgba(0, 119, 255, 0.14) 0%, transparent 65%);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+
+    .page-header::after {
+      content: '';
+      position: absolute;
+      bottom: -100px; left: -100px;
+      width: 380px; height: 380px;
+      background: radial-gradient(circle, rgba(0, 180, 255, 0.09) 0%, transparent 65%);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+
+    .page-header-inner {
+      max-width: 760px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 1;
+    }
+
+    .breadcrumb {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 32px;
+      list-style: none;
+    }
+
+    .breadcrumb a {
+      color: rgba(255,255,255,0.55);
+      text-decoration: none;
+      font-size: 0.82rem;
+      font-weight: 500;
+      transition: color 0.25s ease;
+    }
+
+    .breadcrumb a:hover { color: #ffffff; }
+
+    .breadcrumb .sep {
+      color: rgba(255,255,255,0.3);
+      font-size: 0.82rem;
+    }
+
+    .breadcrumb .current {
+      color: rgba(255,255,255,0.85);
+      font-size: 0.82rem;
+      font-weight: 600;
+    }
+
+    .header-logo-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: #ffffff;
+      border-radius: 22px;
+      padding: 22px 56px;
+      margin-bottom: 36px;
+      box-shadow:
+        0 16px 48px rgba(0,0,0,0.35),
+        0 4px 12px rgba(0,0,0,0.18);
+    }
+
+    .header-logo-badge img {
+      height: 80px;
+      width: auto;
+      object-fit: contain;
+      display: block;
+    }
+
+    .page-title {
+      font-size: clamp(1.9rem, 4vw, 3rem);
+      font-weight: 800;
+      color: #ffffff;
+      margin: 0 0 16px;
+      line-height: 1.12;
+      letter-spacing: -0.4px;
+    }
+
+    .page-subtitle {
+      font-size: 1.05rem;
+      color: rgba(255,255,255,0.65);
+      line-height: 1.72;
+      margin: 0;
+    }
+
+    /* ============================================================
+       Section Shared
+    ============================================================ */
+    .section-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .section-label {
+      display: inline-block;
+      background: rgba(0,119,255,0.10);
+      color: #0055ff;
+      border: 1px solid rgba(0,119,255,0.18);
+      border-radius: 50px;
+      padding: 6px 18px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+
+    .section-heading {
+      font-size: clamp(1.6rem, 3vw, 2.4rem);
+      font-weight: 800;
+      color: #0a1628;
+      line-height: 1.18;
+      letter-spacing: -0.3px;
+    }
+
+    .section-heading span { color: #0077ff; }
+
+    /* ============================================================
+       About DELIXI
+    ============================================================ */
+    .about-section {
+      padding: 88px 40px;
+      background: #ffffff;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 72px;
+      align-items: center;
+    }
+
+    .about-text p {
+      font-size: 1.02rem;
+      color: #3a4a6b;
+      line-height: 1.85;
+      margin-bottom: 18px;
+    }
+
+    .about-text p:last-child { margin-bottom: 0; }
+
+    .about-video-panel {
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow:
+        0 20px 60px rgba(0,30,80,0.18),
+        0 4px 16px rgba(0,0,0,0.10);
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+    }
+
+    .about-video-panel iframe {
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%;
+      height: 100%;
+      border: none;
+      display: block;
+    }
+
+    /* ============================================================
+       Stats
+    ============================================================ */
+    .stats-section {
+      padding: 72px 40px;
+      background: linear-gradient(135deg, #071120 0%, #0d2045 55%, #0f2d60 100%);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .stats-section::before {
+      content: '';
+      position: absolute;
+      top: -80px; right: -80px;
+      width: 360px; height: 360px;
+      background: radial-gradient(circle, rgba(0,119,255,0.12) 0%, transparent 65%);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 32px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .stat-card {
+      text-align: center;
+      padding: 36px 20px;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.10);
+      border-radius: 20px;
+      backdrop-filter: blur(4px);
+    }
+
+    .stat-number {
+      font-size: clamp(2rem, 3.5vw, 2.8rem);
+      font-weight: 900;
+      color: #ffffff;
+      line-height: 1;
+      margin-bottom: 8px;
+      letter-spacing: -1px;
+    }
+
+    .stat-number span {
+      color: #4da8ff;
+    }
+
+    .stat-label {
+      font-size: 0.88rem;
+      color: rgba(255,255,255,0.6);
+      font-weight: 500;
+      line-height: 1.4;
+    }
+
+    /* ============================================================
+       Why DELIXI
+    ============================================================ */
+    .why-section {
+      padding: 88px 40px;
+      background: #f2f7ff;
+    }
+
+    .why-header {
+      text-align: center;
+      margin-bottom: 56px;
+    }
+
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+    }
+
+    .why-card {
+      background: #ffffff;
+      border-radius: 22px;
+      padding: 36px 30px;
+      border: 1px solid rgba(0,100,220,0.09);
+      box-shadow: 0 2px 16px rgba(0,80,200,0.06);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .why-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 16px 48px rgba(0,80,200,0.13);
+    }
+
+    .why-icon {
+      width: 52px; height: 52px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, #0077ff 0%, #00aaff 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 20px;
+      box-shadow: 0 4px 16px rgba(0,119,255,0.28);
+    }
+
+    .why-icon svg {
+      width: 24px; height: 24px;
+      stroke: #ffffff;
+      fill: none;
+      stroke-width: 1.8;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .why-card h3 {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: #0a1628;
+      margin-bottom: 10px;
+    }
+
+    .why-card p {
+      font-size: 0.92rem;
+      color: #4a5a7a;
+      line-height: 1.78;
+    }
+
+    /* ============================================================
+       Product Range
+    ============================================================ */
+    .products-section {
+      padding: 88px 40px;
+      background: #ffffff;
+    }
+
+    .products-header {
+      text-align: center;
+      margin-bottom: 56px;
+    }
+
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      margin-bottom: 48px;
+    }
+
+    .product-chip {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: #f2f7ff;
+      border: 1px solid rgba(0,100,220,0.11);
+      border-radius: 14px;
+      padding: 16px 20px;
+      transition: background 0.25s, border-color 0.25s;
+    }
+
+    .product-chip:hover {
+      background: #e4efff;
+      border-color: rgba(0,119,255,0.25);
+    }
+
+    .chip-dot {
+      width: 9px; height: 9px;
+      border-radius: 50%;
+      background: #0077ff;
+      flex-shrink: 0;
+    }
+
+    .product-chip span {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: #0a1628;
+    }
+
+    .products-cta {
+      text-align: center;
+    }
+
+    /* ============================================================
+       Partnership
+    ============================================================ */
+    .partnership-section {
+      padding: 88px 40px;
+      background: #f2f7ff;
+    }
+
+    .partnership-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 72px;
+      align-items: center;
+    }
+
+    .partnership-text .section-label { margin-bottom: 14px; }
+    .partnership-text .section-heading { margin-bottom: 20px; }
+
+    .partnership-text p {
+      font-size: 1rem;
+      color: #3a4a6b;
+      line-height: 1.85;
+      margin-bottom: 16px;
+    }
+
+    .partnership-text p:last-of-type { margin-bottom: 28px; }
+
+    .partnership-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: #ffffff;
+      border: 1px solid rgba(0,100,220,0.14);
+      border-radius: 50px;
+      padding: 8px 16px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: #0a1628;
+    }
+
+    .badge svg {
+      width: 14px; height: 14px;
+      stroke: #0077ff;
+      fill: none;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      flex-shrink: 0;
+    }
+
+    .partnership-visual {
+      background: linear-gradient(135deg, #071120 0%, #0d2045 100%);
+      border-radius: 28px;
+      padding: 48px 40px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      box-shadow: 0 20px 60px rgba(0,30,80,0.22);
+    }
+
+    .pv-logos {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 32px;
+      padding-bottom: 28px;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+
+    .pv-logo-box {
+      background: #ffffff;
+      border-radius: 14px;
+      padding: 12px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .pv-logo-box img {
+      height: 70px;
+      width: auto;
+      object-fit: contain;
+    }
+
+    .pv-plus {
+      font-size: 1.8rem;
+      font-weight: 300;
+      color: rgba(255,255,255,0.4);
+    }
+
+    .pv-stat-row {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .pv-stat-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: rgba(255,255,255,0.75);
+      font-size: 0.9rem;
+    }
+
+    .pv-stat-item svg {
+      width: 18px; height: 18px;
+      stroke: #4da8ff;
+      fill: none;
+      stroke-width: 1.8;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      flex-shrink: 0;
+    }
+
+    /* ============================================================
+       CTA
+    ============================================================ */
+    .cta-section {
+      padding: 88px 40px;
+      background: linear-gradient(135deg, #071120 0%, #0d2045 55%, #0f2d60 100%);
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cta-section::before {
+      content: '';
+      position: absolute;
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%);
+      width: 600px; height: 600px;
+      background: radial-gradient(circle, rgba(0,119,255,0.12) 0%, transparent 65%);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+
+    .cta-inner {
+      position: relative;
+      z-index: 1;
+      max-width: 640px;
+      margin: 0 auto;
+    }
+
+    .cta-inner h2 {
+      font-size: clamp(1.7rem, 3.5vw, 2.6rem);
+      font-weight: 800;
+      color: #ffffff;
+      margin-bottom: 16px;
+      line-height: 1.2;
+    }
+
+    .cta-inner p {
+      font-size: 1.05rem;
+      color: rgba(255,255,255,0.65);
+      margin-bottom: 40px;
+      line-height: 1.7;
+    }
+
+    .cta-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      background: #0077ff;
+      color: #ffffff;
+      padding: 14px 32px;
+      border-radius: 50px;
+      font-size: 0.95rem;
+      font-weight: 700;
+      text-decoration: none;
+      transition: background 0.25s, transform 0.2s;
+      display: inline-block;
+    }
+
+    .btn-primary:hover {
+      background: #0060d0;
+      transform: translateY(-2px);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: #ffffff;
+      padding: 14px 32px;
+      border-radius: 50px;
+      font-size: 0.95rem;
+      font-weight: 700;
+      text-decoration: none;
+      border: 2px solid rgba(255,255,255,0.35);
+      transition: border-color 0.25s, transform 0.2s;
+      display: inline-block;
+    }
+
+    .btn-outline:hover {
+      border-color: #ffffff;
+      transform: translateY(-2px);
+    }
+
+    /* ============================================================
+       Fade-in animation
+    ============================================================ */
+    .fade-in-up {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+
+    .fade-in-up.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ============================================================
+       Responsive — Tablet
+    ============================================================ */
+    @media (max-width: 900px) {
+      .about-grid,
+      .partnership-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+
+      .about-video-panel { order: -1; }
+
+      .stats-grid { grid-template-columns: repeat(2, 1fr); }
+      .why-grid   { grid-template-columns: repeat(2, 1fr); }
+      .products-grid { grid-template-columns: repeat(2, 1fr); }
+
+      .page-header { padding: 60px 24px 56px; }
+      .about-section,
+      .stats-section,
+      .why-section,
+      .products-section,
+      .partnership-section,
+      .cta-section { padding: 64px 24px; }
+    }
+
+    @media (max-width: 560px) {
+      .stats-grid { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+      .why-grid   { grid-template-columns: 1fr; }
+      .products-grid { grid-template-columns: 1fr; }
+      .pv-logos { flex-direction: column; gap: 16px; }
+
+      .cta-buttons { flex-direction: column; align-items: center; }
+      .btn-primary,
+      .btn-outline { width: 100%; max-width: 300px; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ============================================================
+     Navbar
+============================================================ -->
+<nav class="navbar">
+  <div class="nav-container">
+
+    <div class="logo">
+      <img src="eLogo (1).png" alt="ExcelTechPlus – Electrical Trading Company Lebanon Logo">
+      <div class="logo-brand">
+        <span class="logo-text">
+          <span class="exceltech">ExcelTech</span><span class="plus">plus</span>
+        </span>
+        <span class="logo-slogan">Excellence Delivered</span>
+      </div>
+    </div>
+
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="index.html#hero" title="ExcelTechPlus Home – Electrical Trading Company Lebanon">Home</a></li>
+      <li><a href="aboutus.html" title="About ExcelTechPlus – Our Mission &amp; Vision">About Us</a></li>
+      <li><a href="index.html#catalogues" title="Our Partner Brand – DELIXI Electric Lebanon">Our Brand</a></li>
+      <li><a href="contact.html" title="Contact ExcelTechPlus – Beirut, Lebanon">Contact Us</a></li>
+    </ul>
+
+    <div class="hamburger" id="hamburger">☰</div>
+  </div>
+</nav>
+
+<!-- ============================================================
+     Page Header
+============================================================ -->
+<header class="page-header">
+  <div class="page-header-inner">
+
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="index.html">Home</a>
+      <span class="sep">/</span>
+      <a href="index.html#catalogues">Our Brand</a>
+      <span class="sep">/</span>
+      <span class="current">About DELIXI</span>
+    </nav>
+
+    <div class="header-logo-badge">
+      <img src="Delixy logo.webp" alt="DELIXI Electric – Official Partner of ExcelTechPlus Lebanon">
+    </div>
+
+    <h1 class="page-title">Know More About DELIXI</h1>
+    <p class="page-subtitle">A global leader in electrical solutions — trusted by industries across more than 100 countries.</p>
+
+  </div>
+</header>
+
+<!-- ============================================================
+     About DELIXI
+============================================================ -->
+<section class="about-section">
+  <div class="section-inner">
+    <div class="about-grid fade-in-up">
+
+      <div class="about-text">
+        <span class="section-label">The Brand</span>
+        <h2 class="section-heading" style="margin-bottom:20px;">A Global <span>Electrical</span> Leader</h2>
+        <p>
+          Founded in 1991 in Liushi, Zhejiang, China — the electrical capital of the world — DELIXI Electric has grown from a regional manufacturer into a globally recognized electrical brand with a presence in over 100 countries.
+        </p>
+        <p>
+          DELIXI Electric designs, manufactures, and supplies a comprehensive range of electrical products covering power distribution, motor control, industrial automation, and energy management. With over 10,000 product lines and multiple international certifications, DELIXI is built for demanding commercial, industrial, and residential applications.
+        </p>
+        <p>
+          The company operates multiple state-of-the-art manufacturing facilities with strict quality control systems certified to ISO 9001, and products carry CE, CCC, and other international marks — ensuring compliance and reliability in any market.
+        </p>
+      </div>
+
+      <div class="about-video-panel">
+        <iframe
+          src="https://www.youtube.com/embed/GYQO8eg5mHw"
+          title="DELIXI Electric – Brand Introduction"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen>
+        </iframe>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     Stats
+============================================================ -->
+<section class="stats-section">
+  <div class="section-inner">
+    <div class="stats-grid">
+
+      <div class="stat-card fade-in-up">
+        <div class="stat-number">1991</div>
+        <div class="stat-label">Year Founded</div>
+      </div>
+
+      <div class="stat-card fade-in-up">
+        <div class="stat-number">100<span>+</span></div>
+        <div class="stat-label">Countries Worldwide</div>
+      </div>
+
+      <div class="stat-card fade-in-up">
+        <div class="stat-number">10K<span>+</span></div>
+        <div class="stat-label">Product Lines</div>
+      </div>
+
+      <div class="stat-card fade-in-up">
+        <div class="stat-number">ISO</div>
+        <div class="stat-label">9001 Certified Quality</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     Why DELIXI
+============================================================ -->
+<section class="why-section">
+  <div class="section-inner">
+    <div class="why-header fade-in-up">
+      <span class="section-label">Why DELIXI</span>
+      <h2 class="section-heading">Built for Performance.<br>Trusted Worldwide.</h2>
+    </div>
+
+    <div class="why-grid">
+
+      <div class="why-card fade-in-up">
+        <div class="why-icon">
+          <svg viewBox="0 0 24 24">
+            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+          </svg>
+        </div>
+        <h3>Proven Quality</h3>
+        <p>Every DELIXI product is manufactured under ISO 9001 certified processes with rigorous testing. CE and CCC marks ensure your installations meet the highest international standards.</p>
+      </div>
+
+      <div class="why-card fade-in-up">
+        <div class="why-icon">
+          <svg viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="10"/>
+            <line x1="2" y1="12" x2="22" y2="12"/>
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+          </svg>
+        </div>
+        <h3>Global Reach</h3>
+        <p>With distribution networks spanning over 100 countries and a track record built over 30+ years, DELIXI is a name trusted by engineers and contractors around the world.</p>
+      </div>
+
+      <div class="why-card fade-in-up">
+        <div class="why-icon">
+          <svg viewBox="0 0 24 24">
+            <path d="M9 3H5a2 2 0 0 0-2 2v4m6-6h10a2 2 0 0 1 2 2v4M9 3v18m0 0h10a2 2 0 0 0 2-2V9M9 21H5a2 2 0 0 1-2-2V9m0 0h18"/>
+          </svg>
+        </div>
+        <h3>Complete Product Range</h3>
+        <p>From main circuit breakers and motor starters to PLCs, HMI panels, and cable management — DELIXI offers a one-stop solution for every electrical installation need.</p>
+      </div>
+
+      <div class="why-card fade-in-up">
+        <div class="why-icon">
+          <svg viewBox="0 0 24 24">
+            <path d="M13 2L3 14h9l-1 8 10-12h-9z"/>
+          </svg>
+        </div>
+        <h3>Energy Efficiency</h3>
+        <p>DELIXI's power management and automation systems are designed to optimize energy consumption, reduce waste, and lower operational costs in commercial and industrial facilities.</p>
+      </div>
+
+      <div class="why-card fade-in-up">
+        <div class="why-icon">
+          <svg viewBox="0 0 24 24">
+            <rect x="6" y="6" width="12" height="12" rx="2"/>
+            <rect x="9" y="9" width="6" height="6" rx="1"/>
+            <path d="M9 3v3M12 3v3M15 3v3M9 18v3M12 18v3M15 18v3M3 9h3M3 12h3M3 15h3M18 9h3M18 12h3M18 15h3"/>
+          </svg>
+        </div>
+        <h3>Advanced Automation</h3>
+        <p>DELIXI's industrial automation line — including PLCs, servo drives, and frequency inverters — brings smart control to production lines and building management systems.</p>
+      </div>
+
+      <div class="why-card fade-in-up">
+        <div class="why-icon">
+          <svg viewBox="0 0 24 24">
+            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+            <circle cx="9" cy="7" r="4"/>
+            <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+            <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+          </svg>
+        </div>
+        <h3>Dedicated Support</h3>
+        <p>Through ExcelTechPlus, DELIXI products in Lebanon come with local expertise, pre-sales technical guidance, and after-sales support — so you're never alone on a project.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     Product Range
+============================================================ -->
+<section class="products-section">
+  <div class="section-inner">
+    <div class="products-header fade-in-up">
+      <span class="section-label">Product Range</span>
+      <h2 class="section-heading">9 Categories. Thousands of Products.</h2>
+    </div>
+
+    <div class="products-grid fade-in-up">
+      <div class="product-chip"><span class="chip-dot"></span><span>First Power Distribution</span></div>
+      <div class="product-chip"><span class="chip-dot"></span><span>Secondary Power Distribution</span></div>
+      <div class="product-chip"><span class="chip-dot"></span><span>Terminal Power Distribution</span></div>
+      <div class="product-chip"><span class="chip-dot"></span><span>Power Management System</span></div>
+      <div class="product-chip"><span class="chip-dot"></span><span>Motor Protection &amp; Control</span></div>
+      <div class="product-chip"><span class="chip-dot"></span><span>Industrial Equipment &amp; Switch</span></div>
+      <div class="product-chip"><span class="chip-dot"></span><span>Power Supply Products</span></div>
+      <div class="product-chip"><span class="chip-dot"></span><span>Industrial Automation</span></div>
+      <div class="product-chip"><span class="chip-dot"></span><span>Electrical Auxiliary Material</span></div>
+    </div>
+
+    <div class="products-cta fade-in-up">
+      <a href="delixi-products.html" class="btn-primary">Browse All Product Categories</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     Partnership
+============================================================ -->
+<section class="partnership-section">
+  <div class="section-inner">
+    <div class="partnership-grid">
+
+      <div class="partnership-text fade-in-up">
+        <span class="section-label">Our Partnership</span>
+        <h2 class="section-heading">DELIXI in <span>Lebanon and Syria</span><br>through ExcelTechPlus</h2>
+        <p>
+          ExcelTechPlus is the dedicated trading partner for DELIXI Electric in Lebanon and Syria, bringing the brand's full product range directly to contractors, engineers, and businesses across Beirut, Damascus, and the wider region.
+        </p>
+        <p>
+          We provide local stock availability, competitive pricing, and hands-on technical guidance — ensuring that DELIXI products are accessible and supported wherever your project demands it.
+        </p>
+
+        <div class="partnership-badges">
+          <span class="badge">
+            <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+            Local Stock
+          </span>
+          <span class="badge">
+            <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+            Technical Support
+          </span>
+          <span class="badge">
+            <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+            Competitive Pricing
+          </span>
+          <span class="badge">
+            <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+            Full Product Range
+          </span>
+          <span class="badge">
+            <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+            Fast Delivery
+          </span>
+        </div>
+      </div>
+
+      <div class="partnership-visual fade-in-up">
+        <div class="pv-logos">
+          <div class="pv-logo-box">
+            <img src="Delixy logo.webp" alt="DELIXI Electric">
+          </div>
+          <span class="pv-plus">×</span>
+          <div class="pv-logo-box">
+            <img src="eLogo (1).png" alt="ExcelTechPlus">
+          </div>
+        </div>
+        <div class="pv-stat-row">
+          <div class="pv-stat-item">
+            <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Serving Lebanon &amp; Syria from Beirut
+          </div>
+          <div class="pv-stat-item">
+            <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.13 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.04 2H6a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Direct line: +961 70 174 237
+          </div>
+          <div class="pv-stat-item">
+            <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            info@exceltechplus.com
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     CTA
+============================================================ -->
+<section class="cta-section">
+  <div class="cta-inner fade-in-up">
+    <h2>Ready to Source DELIXI Products?</h2>
+    <p>Contact ExcelTechPlus today for pricing, availability, and expert advice on any DELIXI product for your project.</p>
+    <div class="cta-buttons">
+      <a href="delixi-products.html" class="btn-primary">View All Products</a>
+      <a href="contact.html" class="btn-outline">Contact Us</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     Footer
+============================================================ -->
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-main">
+
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <img src="eLogo (1).png" alt="ExcelTechPlus Logo">
+          <span>ExcelTechPlus</span>
+        </div>
+        <p class="footer-description">
+          Delivering high-quality electrical solutions across Lebanon, ExcelTechPlus combines innovation, reliability, and expertise to support long-term partnerships and sustainable growth.
+        </p>
+        <div class="footer-social">
+          <a href="https://www.facebook.com/share/1CD551nmks/" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          </a>
+          <a href="https://www.instagram.com/exceltechplus" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          </a>
+          <a href="https://wa.me/96170174237" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#catalogues" title="Our Partner Brand – DELIXI Electric Lebanon">Our Brand</a></li>
+          <li><a href="aboutus.html">About Us</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links">
+        <h4>DELIXI Products</h4>
+        <ul>
+          <li><a href="first power distribution.html">First Power Distribution</a></li>
+          <li><a href="secondary power distribution.html">Secondary Power Distribution</a></li>
+          <li><a href="terminal power distribution.html">Terminal Power Distribution</a></li>
+          <li><a href="power management system.html">Power Management System</a></li>
+          <li><a href="motors protection and control.html">Motors Protection &amp; Control</a></li>
+          <li><a href="industrial equipment and switch.html">Industrial Equipment &amp; Switch</a></li>
+          <li><a href="power supply products.html">Power Supply Products</a></li>
+          <li><a href="industrial automation.html">Industrial Automation</a></li>
+          <li><a href="electrical auxiliary material.html">Electrical Auxiliary Material</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <h4>Contact Info</h4>
+        <ul>
+          <li>
+            <a href="https://www.google.com/maps?q=Beirut,Lebanon" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Beirut, Lebanon
+            </a>
+          </li>
+          <li>
+            <a href="tel:+96170174237">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.13 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.04 2H6a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              +961 70 174 237
+            </a>
+          </li>
+          <li>
+            <a href="mailto:info@exceltechplus.com">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              info@exceltechplus.com
+            </a>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 ExcelTechPlus. All rights reserved.</p>
+      <div class="footer-legal"></div>
+    </div>
+  </div>
+</footer>
+
+<!-- ============================================================
+     Scripts
+============================================================ -->
+<script>
+  // Hamburger menu
+  const hamburger = document.getElementById('hamburger');
+  const navMenu   = document.getElementById('nav-menu');
+
+  hamburger.addEventListener('click', () => {
+    navMenu.classList.toggle('active');
+    hamburger.innerHTML = navMenu.classList.contains('active') ? '✕' : '☰';
+  });
+
+  document.querySelectorAll('.nav-menu li a').forEach(link => {
+    link.addEventListener('click', () => {
+      navMenu.classList.remove('active');
+      hamburger.innerHTML = '☰';
+    });
+  });
+
+  document.addEventListener('click', e => {
+    if (!hamburger.contains(e.target) && !navMenu.contains(e.target)) {
+      navMenu.classList.remove('active');
+      hamburger.innerHTML = '☰';
+    }
+  });
+
+  // Fade-in on scroll
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+
+  document.querySelectorAll('.fade-in-up').forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>

@@ -1,26 +1,36 @@
-/* Hero Section */
+/* ============================================================
+   Hero Section
+============================================================ */
 .hero {
-  min-height: 90vh;
+  min-height: 100vh;
   display: flex;
   align-items: center;
-  padding: 60px 40px;
-  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  padding: 80px 40px;
+  background-image: url('card-back.webp');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
   position: relative;
   overflow: hidden;
 }
 
+/* Dark blue overlay for contrast and premium look */
 .hero::before {
   content: '';
   position: absolute;
-  top: -50%;
-  right: -10%;
-  width: 600px;
-  height: 600px;
-  background: rgba(0, 123, 255, 0.05);
-  border-radius: 50%;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(0, 15, 50, 0.78) 0%,
+    rgba(0, 40, 100, 0.65) 50%,
+    rgba(0, 20, 60, 0.72) 100%
+  );
   z-index: 0;
 }
 
+/* ============================================================
+   Layout Container
+============================================================ */
 .hero-container {
   max-width: 1200px;
   margin: 0 auto;
@@ -33,32 +43,47 @@
   z-index: 1;
 }
 
-/* Hero Content */
+/* ============================================================
+   Left: Text Content
+============================================================ */
 .hero-content {
-  animation: fadeInLeft 0.8s ease;
+  animation: heroFadeLeft 0.9s ease both;
+}
+
+.hero-label {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  color: #60b8ff;
+  text-transform: uppercase;
+  background: rgba(0, 123, 255, 0.12);
+  border: 1px solid rgba(96, 184, 255, 0.35);
+  padding: 6px 18px;
+  border-radius: 50px;
+  margin-bottom: 20px;
 }
 
 .hero-title {
-  font-size: 3.5rem;
-  font-weight: 700;
-  color: #111;
-  line-height: 1.2;
-  margin-bottom: 20px;
-  background: linear-gradient(135deg, #111 0%, #007bff 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
+  font-size: 3.4rem;
+  font-weight: 800;
+  color: #ffffff;
+  line-height: 1.15;
+  margin-bottom: 22px;
+  letter-spacing: -0.5px;
 }
 
 .hero-description {
-  font-size: 1.2rem;
-  color: #555;
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.72);
   line-height: 1.8;
-  margin-bottom: 30px;
-  max-width: 500px;
+  margin-bottom: 36px;
+  max-width: 480px;
 }
 
-/* Buttons */
+/* ============================================================
+   Button
+============================================================ */
 .hero-buttons {
   display: flex;
   gap: 15px;
@@ -67,7 +92,7 @@
 
 .btn {
   display: inline-block;
-  padding: 15px 35px;
+  padding: 15px 38px;
   text-decoration: none;
   font-weight: 600;
   font-size: 1rem;
@@ -78,84 +103,134 @@
 }
 
 .btn-primary {
-  background: #007bff;
-  color: white;
-  box-shadow: 0 4px 15px rgba(0, 123, 255, 0.3);
+  background: linear-gradient(135deg, #0077ff 0%, #0056cc 100%);
+  color: #ffffff;
+  box-shadow: 0 6px 24px rgba(0, 119, 255, 0.45);
 }
 
 .btn-primary:hover {
-  background: #0056b3;
-  transform: translateY(-2px);
-  box-shadow: 0 6px 20px rgba(0, 123, 255, 0.4);
+  background: linear-gradient(135deg, #0088ff 0%, #0066dd 100%);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 32px rgba(0, 119, 255, 0.55);
 }
 
 .btn-secondary {
   background: transparent;
-  color: #111;
-  border: 2px solid #111;
+  color: #ffffff;
+  border: 2px solid rgba(255, 255, 255, 0.5);
 }
 
 .btn-secondary:hover {
-  background: #111;
-  color: white;
+  background: rgba(255, 255, 255, 0.1);
+  border-color: #ffffff;
   transform: translateY(-2px);
 }
 
-/* Hero Image */
-.hero-image {
+/* ============================================================
+   Right: Product Slider
+============================================================ */
+.hero-slider {
   position: relative;
-  animation: fadeInRight 0.8s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: heroFadeRight 0.9s ease both;
 }
 
-.hero-image img {
-  width: 100%;
-  max-width: 550px;
-  height: auto;
-  border-radius: 20px;
-  box-shadow: 0 20px 60px rgba(0,0,0,0.15);
-  object-fit: cover;
-}
-
-.hero-image::before {
-  content: '';
+/* Soft glow behind product image */
+.slider-glow {
   position: absolute;
-  top: 20px;
-  left: 20px;
-  right: -20px;
-  bottom: -20px;
-  border: 3px solid #007bff;
-  border-radius: 20px;
-  z-index: -1;
-  opacity: 0.3;
+  width: 480px;
+  height: 480px;
+  background: radial-gradient(
+    circle,
+    rgba(0, 140, 255, 0.28) 0%,
+    rgba(0, 80, 200, 0.12) 50%,
+    transparent 70%
+  );
+  border-radius: 50%;
+  z-index: 0;
+  pointer-events: none;
 }
 
-/* Animations */
-@keyframes fadeInLeft {
-  from {
-    opacity: 0;
-    transform: translateX(-50px);
+.slider-images {
+  position: relative;
+  width: 100%;
+  max-width: 560px;
+  height: 480px;
+  z-index: 1;
+}
+
+/* All product images stacked; only .active is visible */
+.slider-images img {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%) translateY(0px);
+  width: 100%;
+  max-width: 100%;
+  max-height: 480px;
+  object-fit: contain;
+  opacity: 0;
+  transition: opacity 0.9s ease;
+  /* Floating animation runs on the active image */
+  will-change: transform, opacity;
+  user-select: none;
+  pointer-events: none;
+}
+
+.slider-images img.active {
+  opacity: 1;
+  animation: productFloat 5s ease-in-out infinite;
+}
+
+/* ============================================================
+   Animations
+============================================================ */
+@keyframes heroFadeLeft {
+  from { opacity: 0; transform: translateX(-40px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes heroFadeRight {
+  from { opacity: 0; transform: translateX(40px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes productFloat {
+  0%,  100% { transform: translateX(-50%) translateY(0px);   }
+  50%        { transform: translateX(-50%) translateY(-14px); }
+}
+
+/* ============================================================
+   Responsive — Tablet (keep 2-col if screen allows)
+============================================================ */
+@media (max-width: 1024px) {
+  .hero-container {
+    gap: 40px;
   }
-  to {
-    opacity: 1;
-    transform: translateX(0);
+
+  .hero-title {
+    font-size: 2.8rem;
+  }
+
+  .slider-images {
+    height: 400px;
+    max-width: 460px;
+  }
+
+  .slider-glow {
+    width: 380px;
+    height: 380px;
   }
 }
 
-@keyframes fadeInRight {
-  from {
-    opacity: 0;
-    transform: translateX(50px);
-  }
-  to {
-    opacity: 1;
-    transform: translateX(0);
-  }
-}
-
-/* Responsive */
-@media (max-width: 968px) {
+/* ============================================================
+   Responsive — Mobile (stack vertically)
+============================================================ */
+@media (max-width: 768px) {
   .hero {
-    padding: 40px 20px;
+    padding: 110px 24px 60px;
     min-height: auto;
   }
 
@@ -165,12 +240,13 @@
     gap: 40px;
   }
 
-  .hero-title {
-    font-size: 2.5rem;
+  .hero-label {
+    margin-left: auto;
+    margin-right: auto;
+    display: inline-block;
   }
 
   .hero-description {
-    font-size: 1.1rem;
     margin-left: auto;
     margin-right: auto;
   }
@@ -179,27 +255,52 @@
     justify-content: center;
   }
 
-  .hero-image {
-    order: -1; /* Image on top on mobile */
+  /* Slider below text on mobile */
+  .hero-slider {
+    order: 1;
+    margin-top: 0;
   }
 
-  .hero-image img {
-    max-width: 100%;
+  .hero-content {
+    order: 0;
+  }
+
+  .slider-images {
+    height: 300px;
+    max-width: 320px;
+    margin: 0 auto;
+  }
+
+  .slider-images img {
+    max-height: 300px;
+  }
+
+  .slider-glow {
+    width: 280px;
+    height: 280px;
   }
 }
 
 @media (max-width: 480px) {
   .hero-title {
-    font-size: 2rem;
+    font-size: 2.1rem;
+  }
+
+  .hero-description {
+    font-size: 1rem;
   }
 
   .btn {
-    padding: 12px 28px;
+    padding: 13px 30px;
     font-size: 0.95rem;
   }
 
-  .hero-buttons {
-    flex-direction: column;
-    align-items: center;
+  .slider-images {
+    height: 250px;
+    max-width: 260px;
+  }
+
+  .slider-images img {
+    max-height: 250px;
   }
 }

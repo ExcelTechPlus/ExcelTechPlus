@@ -1,0 +1,20 @@
+# robots.txt – ExcelTechPlus
+# https://www.exceltechplus.com
+
+# Allow all search engine crawlers
+User-agent: *
+Allow: /
+
+# Allow main pages
+Allow: /index.html
+Allow: /aboutus.html
+Allow: /contact.html
+Allow: /catalog1.html
+
+# Block private and asset-only directories from indexing
+Disallow: /node_modules/
+Disallow: /.git/
+Disallow: /.vscode/
+
+# Sitemap location
+Sitemap: https://www.exceltechplus.com/sitemap.xml

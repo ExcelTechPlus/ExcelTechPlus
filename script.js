@@ -27,3 +27,56 @@ document.addEventListener('click', (e) => {
     hamburger.innerHTML = '☰';
   }
 });
+
+// ============================================================
+// Scroll Fade-in Animations
+// ============================================================
+(function () {
+  const fadeEls = document.querySelectorAll('.fade-in-up');
+  if (!fadeEls.length) return;
+
+  const observer = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+
+  fadeEls.forEach(function (el) { observer.observe(el); });
+})();
+
+// ============================================================
+// Hero Product Image Slider
+// To add more products: uncomment the placeholder <img> tags
+// in the hero section of index.html and update the src paths.
+// ============================================================
+(function () {
+  const sliderWrapper = document.getElementById('heroSlider');
+  const images = document.querySelectorAll('#sliderImages img');
+
+  if (!sliderWrapper || images.length < 2) return;
+
+  let current = 0;
+  let intervalId;
+
+  function goToSlide(index) {
+    images[current].classList.remove('active');
+    current = (index + images.length) % images.length;
+    images[current].classList.add('active');
+  }
+
+  function startAuto() {
+    intervalId = setInterval(() => goToSlide(current + 1), 3000);
+  }
+
+  function stopAuto() {
+    clearInterval(intervalId);
+  }
+
+  sliderWrapper.addEventListener('mouseenter', stopAuto);
+  sliderWrapper.addEventListener('mouseleave', startAuto);
+
+  startAuto();
+})();
